@@ -1,0 +1,7 @@
+numpy
+torch==2.0.1
+torchvision
+pytorchcv
+super-image
+datasets
+lightning
